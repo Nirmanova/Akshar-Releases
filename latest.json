@@ -64,6 +64,13 @@
       "size": 8008192,
       "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
+    "Purnakshar": {
+      "version": "0.6.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Purnakshar-v0.6.0/Purnakshar-Setup.exe",
+      "sha256": "5272875b099ca00d3cdf64fa39b999610e1883b319f0e98b9840a47d25f11d4c",
+      "size": 59939444,
+      "notes": "First installer. Updates now install themselves from the Akshar download page."
+    },
     "Sanchayakshar": {
       "version": "0.7.1",
       "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Sanchayakshar-v0.7.1/Sanchayakshar-Setup.exe",
