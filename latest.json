@@ -37,11 +37,11 @@
       "notes": "New: a Graphics (GPU) reading, with the video memory in use."
     },
     "Margakshar": {
-      "version": "0.2.0",
-      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Margakshar-v0.2.0/Margakshar-Setup.exe",
-      "sha256": "336c277d22f1c496261677e839c63f8d001a17e7840a8e816bfd9fd7a85537ac",
-      "size": 8017408,
-      "notes": "Updates now install themselves from the Akshar download page."
+      "version": "0.2.1",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Margakshar-v0.2.1/Margakshar-Setup.exe",
+      "sha256": "a060f3827857fbfc333e2c04b02e540ff652688ce6bfe26c15fb9a8f37197d28",
+      "size": 8010752,
+      "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Nivadakshar": {
       "version": "0.3.0",
