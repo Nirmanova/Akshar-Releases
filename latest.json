@@ -22,6 +22,13 @@
       "size": 8371200,
       "notes": "Updates now install themselves from the Akshar download page."
     },
+    "Manchakshar": {
+      "version": "0.2.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Manchakshar-v0.2.0/Manchakshar-Setup.exe",
+      "sha256": "f1bac2d3638a799aeb172e05fadeba048d41f87a6350e816f8f5333f842922fb",
+      "size": 8053760,
+      "notes": "Updates now install themselves from the Akshar download page."
+    },
     "Mapakshar": {
       "version": "0.2.0",
       "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Mapakshar-v0.2.0/Mapakshar-Setup.exe",
