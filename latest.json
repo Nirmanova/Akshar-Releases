@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-11",
+  "apps": {
+    "Konakshar": {
+      "version": "1.3.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Konakshar-v1.3.0/Konakshar-Setup.exe",
+      "sha256": "efa73a8a3135303fd86512d1c61928f983619f2ef8d0302fb4360d6e5fa0450a",
+      "size": 8371200,
+      "notes": "Updates now install themselves from the Akshar download page."
+    }
+  }
+}

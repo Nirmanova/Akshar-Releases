@@ -1,3 +1,11 @@
 # Akshar apps: downloads
 
-Installers appear here shortly.
+Small Windows apps by Hemant Bajaj. Download an installer and open it; it installs for your user account only and needs no administrator rights. Installed apps update themselves from this page.
+
+| App | Version | Download | Size |
+|---|---|---|---|
+| Konakshar | 1.3.0 | [Konakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Konakshar-v1.3.0/Konakshar-Setup.exe) | 8.0 MB |
+
+Windows may show a "Windows protected your PC" notice because the installers are not yet code-signed: choose **More info**, then **Run anyway**.
+
+Last updated 2026-12-11.
