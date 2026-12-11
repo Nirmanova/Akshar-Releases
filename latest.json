@@ -35,6 +35,13 @@
       "sha256": "df17e398cbe5cc416c25856489b1a5df18296cf5b2890ff88d180c80ab891597",
       "size": 8352768,
       "notes": "Updates now install themselves from the Akshar download page."
+    },
+    "Niyantrakshar": {
+      "version": "0.2.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Niyantrakshar-v0.2.0/Niyantrakshar-Setup.exe",
+      "sha256": "2eae0de7b810d9bb5370e94bfda60e792ea8912b7f38581e4153c65e7acf4b5a",
+      "size": 8005632,
+      "notes": "Updates now install themselves from the Akshar download page."
     }
   }
 }
