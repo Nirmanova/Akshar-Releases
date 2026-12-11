@@ -21,6 +21,13 @@
       "sha256": "55e5a6fddc485d937bbe25c9db5e822894448ccd2c6f802ed81685716c3a9a91",
       "size": 7925760,
       "notes": "Updates now install themselves from the Akshar download page."
+    },
+    "Margakshar": {
+      "version": "0.2.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Margakshar-v0.2.0/Margakshar-Setup.exe",
+      "sha256": "336c277d22f1c496261677e839c63f8d001a17e7840a8e816bfd9fd7a85537ac",
+      "size": 8017408,
+      "notes": "Updates now install themselves from the Akshar download page."
     }
   }
 }
