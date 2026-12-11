@@ -23,11 +23,11 @@
       "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Manchakshar": {
-      "version": "0.2.0",
-      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Manchakshar-v0.2.0/Manchakshar-Setup.exe",
-      "sha256": "f1bac2d3638a799aeb172e05fadeba048d41f87a6350e816f8f5333f842922fb",
-      "size": 8053760,
-      "notes": "Updates now install themselves from the Akshar download page."
+      "version": "0.2.1",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Manchakshar-v0.2.1/Manchakshar-Setup.exe",
+      "sha256": "b9f28e63fc282644c69341738b0743a4fed6169f160a35557b836f69e89ff265",
+      "size": 8045568,
+      "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Mapakshar": {
       "version": "0.3.0",
