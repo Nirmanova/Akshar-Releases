@@ -16,11 +16,11 @@
       "notes": "Updates now install themselves from the Akshar download page."
     },
     "Konakshar": {
-      "version": "1.3.0",
-      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Konakshar-v1.3.0/Konakshar-Setup.exe",
-      "sha256": "efa73a8a3135303fd86512d1c61928f983619f2ef8d0302fb4360d6e5fa0450a",
-      "size": 8371200,
-      "notes": "Updates now install themselves from the Akshar download page."
+      "version": "1.3.1",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Konakshar-v1.3.1/Konakshar-Setup.exe",
+      "sha256": "d863976d1ad51a622f088bb695d2d07ddda1c2c05c5ab612d0927333653c65ec",
+      "size": 8273408,
+      "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Manchakshar": {
       "version": "0.2.0",
