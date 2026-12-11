@@ -30,11 +30,11 @@
       "notes": "Updates now install themselves from the Akshar download page."
     },
     "Mapakshar": {
-      "version": "0.2.0",
-      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Mapakshar-v0.2.0/Mapakshar-Setup.exe",
-      "sha256": "55e5a6fddc485d937bbe25c9db5e822894448ccd2c6f802ed81685716c3a9a91",
-      "size": 7925760,
-      "notes": "Updates now install themselves from the Akshar download page."
+      "version": "0.3.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Mapakshar-v0.3.0/Mapakshar-Setup.exe",
+      "sha256": "dab3ea0a47f95fa1016d5256e1a97d510d71c09a7a49bf41e4919095f89fc139",
+      "size": 7935488,
+      "notes": "New: a Graphics (GPU) reading, with the video memory in use."
     },
     "Margakshar": {
       "version": "0.2.0",
