@@ -11,6 +11,7 @@ Small Windows apps by Hemant Bajaj. Download an installer and open it; it instal
 | Margakshar | 0.2.0 | [Margakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Margakshar-v0.2.0/Margakshar-Setup.exe) | 7.6 MB |
 | Nivadakshar | 0.3.0 | [Nivadakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Nivadakshar-v0.3.0/Nivadakshar-Setup.exe) | 8.0 MB |
 | Niyantrakshar | 0.2.0 | [Niyantrakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Niyantrakshar-v0.2.0/Niyantrakshar-Setup.exe) | 7.6 MB |
+| Sanchayakshar | 0.7.0 | [Sanchayakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Sanchayakshar-v0.7.0/Sanchayakshar-Setup.exe) | 9.7 MB |
 
 Windows may show a "Windows protected your PC" notice because the installers are not yet code-signed: choose **More info**, then **Run anyway**.
 

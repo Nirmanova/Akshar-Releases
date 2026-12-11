@@ -49,6 +49,13 @@
       "sha256": "2eae0de7b810d9bb5370e94bfda60e792ea8912b7f38581e4153c65e7acf4b5a",
       "size": 8005632,
       "notes": "Updates now install themselves from the Akshar download page."
+    },
+    "Sanchayakshar": {
+      "version": "0.7.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Sanchayakshar-v0.7.0/Sanchayakshar-Setup.exe",
+      "sha256": "5e08a03bb26d388579daebfc86ddafe5b4995220d6b8216c5485512cde18961f",
+      "size": 10167296,
+      "notes": "Updates now install themselves from the Akshar download page."
     }
   }
 }
