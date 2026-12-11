@@ -28,6 +28,13 @@
       "sha256": "336c277d22f1c496261677e839c63f8d001a17e7840a8e816bfd9fd7a85537ac",
       "size": 8017408,
       "notes": "Updates now install themselves from the Akshar download page."
+    },
+    "Nivadakshar": {
+      "version": "0.3.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Nivadakshar-v0.3.0/Nivadakshar-Setup.exe",
+      "sha256": "df17e398cbe5cc416c25856489b1a5df18296cf5b2890ff88d180c80ab891597",
+      "size": 8352768,
+      "notes": "Updates now install themselves from the Akshar download page."
     }
   }
 }
