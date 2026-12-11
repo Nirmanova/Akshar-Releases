@@ -44,11 +44,11 @@
       "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Nivadakshar": {
-      "version": "0.3.0",
-      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Nivadakshar-v0.3.0/Nivadakshar-Setup.exe",
-      "sha256": "df17e398cbe5cc416c25856489b1a5df18296cf5b2890ff88d180c80ab891597",
-      "size": 8352768,
-      "notes": "Updates now install themselves from the Akshar download page."
+      "version": "0.3.1",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Nivadakshar-v0.3.1/Nivadakshar-Setup.exe",
+      "sha256": "3df0833fd3b2700482b2b1b6a8514362b8220eabb646fac690b4bfa9aebad1aa",
+      "size": 8351744,
+      "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Niyantrakshar": {
       "version": "0.2.0",
