@@ -1,6 +1,13 @@
 {
   "updated": "2026-12-11",
   "apps": {
+    "Chitrakshar": {
+      "version": "1.1.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Chitrakshar-v1.1.0/Chitrakshar-Setup.exe",
+      "sha256": "91d1ad43ef0ae9a4f4fa6b72fce6e241333cc961913a4330c5109ec25b01b5bd",
+      "size": 188928,
+      "notes": "Updates now install themselves from the Akshar download page."
+    },
     "Dweepakshar": {
       "version": "0.3.1",
       "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Dweepakshar-v0.3.1/Dweepakshar-Setup.exe",
