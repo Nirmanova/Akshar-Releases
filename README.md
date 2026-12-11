@@ -6,6 +6,7 @@ Small Windows apps by Hemant Bajaj. Download an installer and open it; it instal
 |---|---|---|---|
 | Jagarakshar | 0.2.0 | [Jagarakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Jagarakshar-v0.2.0/Jagarakshar-Setup.exe) | 7.7 MB |
 | Konakshar | 1.3.0 | [Konakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Konakshar-v1.3.0/Konakshar-Setup.exe) | 8.0 MB |
+| Mapakshar | 0.2.0 | [Mapakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Mapakshar-v0.2.0/Mapakshar-Setup.exe) | 7.6 MB |
 
 Windows may show a "Windows protected your PC" notice because the installers are not yet code-signed: choose **More info**, then **Run anyway**.
 

@@ -14,6 +14,13 @@
       "sha256": "efa73a8a3135303fd86512d1c61928f983619f2ef8d0302fb4360d6e5fa0450a",
       "size": 8371200,
       "notes": "Updates now install themselves from the Akshar download page."
+    },
+    "Mapakshar": {
+      "version": "0.2.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Mapakshar-v0.2.0/Mapakshar-Setup.exe",
+      "sha256": "55e5a6fddc485d937bbe25c9db5e822894448ccd2c6f802ed81685716c3a9a91",
+      "size": 7925760,
+      "notes": "Updates now install themselves from the Akshar download page."
     }
   }
 }
