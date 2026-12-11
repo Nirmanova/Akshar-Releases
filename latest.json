@@ -1,6 +1,13 @@
 {
   "updated": "2026-12-11",
   "apps": {
+    "Dweepakshar": {
+      "version": "0.3.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Dweepakshar-v0.3.0/Dweepakshar-Setup.exe",
+      "sha256": "7a046553909bd0d5746af37578ae3713fa2b782bfab17f19e64ca3b93b21314c",
+      "size": 7996928,
+      "notes": "Updates now install themselves from the Akshar download page."
+    },
     "Jagarakshar": {
       "version": "0.2.0",
       "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Jagarakshar-v0.2.0/Jagarakshar-Setup.exe",

@@ -4,6 +4,7 @@ Small Windows apps by Hemant Bajaj. Download an installer and open it; it instal
 
 | App | Version | Download | Size |
 |---|---|---|---|
+| Dweepakshar | 0.3.0 | [Dweepakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Dweepakshar-v0.3.0/Dweepakshar-Setup.exe) | 7.6 MB |
 | Jagarakshar | 0.2.0 | [Jagarakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Jagarakshar-v0.2.0/Jagarakshar-Setup.exe) | 7.7 MB |
 | Konakshar | 1.3.0 | [Konakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Konakshar-v1.3.0/Konakshar-Setup.exe) | 8.0 MB |
 | Mapakshar | 0.2.0 | [Mapakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Mapakshar-v0.2.0/Mapakshar-Setup.exe) | 7.6 MB |
