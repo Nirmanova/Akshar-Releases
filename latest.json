@@ -58,11 +58,11 @@
       "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Sanchayakshar": {
-      "version": "0.7.0",
-      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Sanchayakshar-v0.7.0/Sanchayakshar-Setup.exe",
-      "sha256": "5e08a03bb26d388579daebfc86ddafe5b4995220d6b8216c5485512cde18961f",
-      "size": 10167296,
-      "notes": "Updates now install themselves from the Akshar download page."
+      "version": "0.7.1",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Sanchayakshar-v0.7.1/Sanchayakshar-Setup.exe",
+      "sha256": "9eab58d782d13c65d3dea88d9623cc2fd8d282038a933d15ad51c19784fe647f",
+      "size": 10162176,
+      "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     }
   }
 }
