@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "apps": {
     "Chitrakshar": {
       "version": "1.1.1",
@@ -77,6 +77,13 @@
       "sha256": "9eab58d782d13c65d3dea88d9623cc2fd8d282038a933d15ad51c19784fe647f",
       "size": 10162176,
       "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
+    },
+    "Setuakshar": {
+      "version": "0.1.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Setuakshar-v0.1.0/Setuakshar-Setup.exe",
+      "sha256": "5afad1ab78de156b08a7927ab309e013c34346ead325381e3522eee1e1e2877e",
+      "size": 8187904,
+      "notes": "First version: private, encrypted settings sync between your devices."
     }
   }
 }
