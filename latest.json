@@ -79,11 +79,11 @@
       "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Setuakshar": {
-      "version": "0.1.0",
-      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Setuakshar-v0.1.0/Setuakshar-Setup.exe",
-      "sha256": "5afad1ab78de156b08a7927ab309e013c34346ead325381e3522eee1e1e2877e",
-      "size": 8187904,
-      "notes": "First version: private, encrypted settings sync between your devices."
+      "version": "0.1.1",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Setuakshar-v0.1.1/Setuakshar-Setup.exe",
+      "sha256": "df5a58279ffce5a58bb363f2fe8f143a337c7b896b042f4f1b6e2211cb78f3b3",
+      "size": 8208896,
+      "notes": "Writes to disk only when something changed."
     },
     "Swarakshar": {
       "version": "2.9.0",
