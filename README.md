@@ -16,6 +16,7 @@ Small Windows apps by Hemant Bajaj. Download an installer and open it; it instal
 | **Purnakshar** | Offline word prediction while you type | 0.6.2 | [Purnakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Purnakshar-v0.6.2/Purnakshar-Setup.exe) | 57.2 MB |
 | **Sanchayakshar** | Drop grid and shelf for files | 0.7.1 | [Sanchayakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Sanchayakshar-v0.7.1/Sanchayakshar-Setup.exe) | 9.7 MB |
 | **Setuakshar** | Keeps the settings of all these apps the same on every device | 0.1.0 | [Setuakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Setuakshar-v0.1.0/Setuakshar-Setup.exe) | 7.8 MB |
+| **Swarakshar** | Voice dictation | 2.9.0 | [Swarakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Swarakshar-v2.9.0/Swarakshar-Setup.exe) | 59.2 MB |
 
 Windows may show a "Windows protected your PC" notice because the installers are not yet code-signed: choose **More info**, then **Run anyway**.
 

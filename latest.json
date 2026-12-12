@@ -84,6 +84,13 @@
       "sha256": "5afad1ab78de156b08a7927ab309e013c34346ead325381e3522eee1e1e2877e",
       "size": 8187904,
       "notes": "First version: private, encrypted settings sync between your devices."
+    },
+    "Swarakshar": {
+      "version": "2.9.0",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Swarakshar-v2.9.0/Swarakshar-Setup.exe",
+      "sha256": "7ef78731558666a2dadc06b8a0b67f35d7ffc31950b55ac0e2114c5fc5e5edba",
+      "size": 62035321,
+      "notes": "Joins the Akshar download page. Updates itself from now on."
     }
   }
 }
