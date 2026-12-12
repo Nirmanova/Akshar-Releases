@@ -65,11 +65,11 @@
       "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Purnakshar": {
-      "version": "0.6.1",
-      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Purnakshar-v0.6.1/Purnakshar-Setup.exe",
-      "sha256": "75415bab1b255ddd3718100caaa2011127e7c73c6b61e64a3d17d03b5c4f1955",
-      "size": 59930334,
-      "notes": "Fix: the app now starts again by itself after an update on computers where the models folder is a link."
+      "version": "0.6.2",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Purnakshar-v0.6.2/Purnakshar-Setup.exe",
+      "sha256": "a3a5846eddd9cd87c10f4c871f6e7fb266f45dc60baa0e5693582de98c7fb80e",
+      "size": 59935533,
+      "notes": "Works with the new settings sync app."
     },
     "Sanchayakshar": {
       "version": "0.7.1",

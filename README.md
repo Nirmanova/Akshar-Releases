@@ -13,7 +13,7 @@ Small Windows apps by Hemant Bajaj. Download an installer and open it; it instal
 | **Margakshar** | Jump to folders in Open and Save dialogs | 0.2.1 | [Margakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Margakshar-v0.2.1/Margakshar-Setup.exe) | 7.6 MB |
 | **Nivadakshar** | Actions on selected text | 0.3.1 | [Nivadakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Nivadakshar-v0.3.1/Nivadakshar-Setup.exe) | 8.0 MB |
 | **Niyantrakshar** | Quick system switches | 0.2.1 | [Niyantrakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Niyantrakshar-v0.2.1/Niyantrakshar-Setup.exe) | 7.6 MB |
-| **Purnakshar** | Offline word prediction while you type | 0.6.1 | [Purnakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Purnakshar-v0.6.1/Purnakshar-Setup.exe) | 57.2 MB |
+| **Purnakshar** | Offline word prediction while you type | 0.6.2 | [Purnakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Purnakshar-v0.6.2/Purnakshar-Setup.exe) | 57.2 MB |
 | **Sanchayakshar** | Drop grid and shelf for files | 0.7.1 | [Sanchayakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Sanchayakshar-v0.7.1/Sanchayakshar-Setup.exe) | 9.7 MB |
 | **Setuakshar** | Keeps the settings of all these apps the same on every device | 0.1.0 | [Setuakshar-Setup.exe](https://github.com/Nirmanova/Akshar-Releases/releases/download/Setuakshar-v0.1.0/Setuakshar-Setup.exe) | 7.8 MB |
 
