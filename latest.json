@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "apps": {
     "Chitrakshar": {
       "version": "1.1.1",
@@ -79,11 +79,11 @@
       "notes": "New tray icon that is easier to tell apart, and a tooltip that says what the app does."
     },
     "Setuakshar": {
-      "version": "0.1.1",
-      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Setuakshar-v0.1.1/Setuakshar-Setup.exe",
-      "sha256": "df5a58279ffce5a58bb363f2fe8f143a337c7b896b042f4f1b6e2211cb78f3b3",
-      "size": 8208896,
-      "notes": "Writes to disk only when something changed."
+      "version": "0.1.2",
+      "url": "https://github.com/Nirmanova/Akshar-Releases/releases/download/Setuakshar-v0.1.2/Setuakshar-Setup.exe",
+      "sha256": "f9e12e661c3fe9d7758377f1a7540862fd62479702d464c0e235bd5756286bd3",
+      "size": 8209408,
+      "notes": "Fixes settings that contain \u003c, \u003e or \u0026 being stored again and again."
     },
     "Swarakshar": {
       "version": "2.9.0",
